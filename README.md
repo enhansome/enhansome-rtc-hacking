@@ -91,12 +91,12 @@ To the extent possible under law, the authors have waived all copyright and rela
 
 ## Open-source tools
 
-* [Metasploit auxiliary modules](https://github.com/rapid7/metasploit-framework/tree/master/modules/auxiliary/voip) ⭐ 39,700 | 🐛 602 | 🌐 Ruby | 📅 2026-11-27
+* [Metasploit auxiliary modules](https://github.com/rapid7/metasploit-framework/tree/master/modules/auxiliary/voip) ⭐ 39,711 | 🐛 606 | 🌐 Ruby | 📅 2026-11-27
 * [SIPVicious OSS](https://github.com/EnableSecurity/sipvicious/) ⭐ 1,116 | 🐛 0 | 🌐 Python | 📅 2026-07-10 - A set of tools to audit SIP based systems
 * [stunner](https://github.com/firefart/stunner) ⭐ 869 | 🐛 4 | 🌐 Go | 📅 2026-11-17 -  a tool to test and exploit STUN, TURN and TURN over TCP servers.
-* [SIPPTS](https://github.com/Pepelux/sippts) ⭐ 579 | 🐛 0 | 🌐 Python | 📅 2026-11-11 - Another set of tools to audit VoIP servers and devices using SIP protocol.
+* [SIPPTS](https://github.com/Pepelux/sippts) ⭐ 580 | 🐛 0 | 🌐 Python | 📅 2026-11-11 - Another set of tools to audit VoIP servers and devices using SIP protocol.
 * [TURNt](https://github.com/praetorian-inc/turnt) ⭐ 444 | 🐛 2 | 🌐 Go | 📅 2026-06-09 - PoC from Praetorian that abuses TURN servers (e.g. Zoom and Teams) to tunnel command-and-control traffic over web-conferencing infrastructure (the "Ghost Calls" technique).
-* [Mr.SIP](https://github.com/meliht/Mr.SIP) ⭐ 438 | 🐛 1 | 🌐 Python | 📅 2026-09-14 - SIP based audit and attack tool.
+* [Mr.SIP](https://github.com/meliht/Mr.SIP) ⭐ 439 | 🐛 1 | 🌐 Python | 📅 2026-09-14 - SIP based audit and attack tool.
 * [sipexer](https://github.com/miconda/sipexer) ⭐ 436 | 🐛 0 | 🌐 Go | 📅 2026-11-16 - modern and flexible SIP command line client for testing SIP servers and devices, with custom requests, registration floods, stateful dialogues and lightweight fuzzing.
 * [VIPROY](https://github.com/fozavci/viproy-voipkit) ⭐ 422 | 🐛 19 | 🌐 Ruby | 📅 2022-02-04 - VoIP pentest framework which can be used with the metasploit-framework.
 * [SigPloit](https://github.com/SigPloiter/SigPloit) ⭐ 408 | 🐛 60 | 🌐 Java | 📅 2019-12-17 - Tool which covers all used SS7, GTP (3G), Diameter (4G) or even SIP protocols for IMS and VoLTE infrastructures.
@@ -105,7 +105,7 @@ To the extent possible under law, the authors have waived all copyright and rela
 * [SeeYouCM Thief](https://github.com/trustedsec/SeeYouCM-Thief) ⭐ 207 | 🐛 0 | 🌐 Python | 📅 2026-11-01 - download and parse configuration files from Cisco phone systems searching for SSH credentials
 * [Turner](https://github.com/staaldraad/turner) ⭐ 199 | 🐛 1 | 🌐 Go | 📅 2023-12-30 - PoC for tunnelling HTTP over a permissive/open TURN server.
 * [sipsak](https://github.com/nils-ohlmeier/sipsak) ⭐ 177 | 🐛 25 | 🌐 C | 📅 2025-05-26 - SIP swiss army knife, has some features that can be used for security testing (e.g. flood more or random mode)
-* [vsaudit](https://github.com/eurialo/vsaudit) ⭐ 109 | 🐛 2 | 🌐 Ruby | 📅 2018-01-22 - VoIP security assessment framework.
+* [vsaudit](https://github.com/eurialo/vsaudit) ⭐ 110 | 🐛 2 | 🌐 Ruby | 📅 2018-01-22 - VoIP security assessment framework.
 * [VoIPShark](https://github.com/pentesteracademy/voipshark) ⭐ 94 | 🐛 2 | 🌐 Lua | 📅 2020-02-18 - Open Source VoIP Analysis Platform
 * [VoIP Hopper](https://github.com/iknowjason/voiphopper) ⚠️ Archived - a tool to exploit insecure VLANs that are often found in IP Telephony infrastructure.
 * [rtpnatscan](https://github.com/kapejod/rtpnatscan) ⭐ 25 | 🐛 0 | 🌐 C | 📅 2017-09-05 - Tool which tests for [rtpbleed](http://rtpbleed.com) vulnerability.
@@ -182,10 +182,10 @@ The following are generic or common vulnerabilities that are related to either s
 
 ## Related lists
 
-* [Awesome Cellular Hacking](https://github.com/W00t3k/Awesome-Cellular-Hacking) ⭐ 4,155 | 🐛 0 | 📅 2026-11-03
+* [Awesome Cellular Hacking](https://github.com/W00t3k/Awesome-Cellular-Hacking) ⭐ 4,156 | 🐛 0 | 📅 2026-11-03
 * [Awesome Telco](https://github.com/ravens/awesome-telco) ⭐ 1,043 | 🐛 1 | 🌐 Python | 📅 2026-11-24
 * [Awesome RTC](https://github.com/rtckit/awesome-rtc/) ⭐ 500 | 🐛 6 | 📅 2026-11-18
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
