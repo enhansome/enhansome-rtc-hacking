@@ -91,13 +91,13 @@ To the extent possible under law, the authors have waived all copyright and rela
 
 ## Open-source tools
 
-* [Metasploit auxiliary modules](https://github.com/rapid7/metasploit-framework/tree/master/modules/auxiliary/voip) ⭐ 39,711 | 🐛 606 | 🌐 Ruby | 📅 2026-11-27
+* [Metasploit auxiliary modules](https://github.com/rapid7/metasploit-framework/tree/master/modules/auxiliary/voip) ⭐ 39,723 | 🐛 600 | 🌐 Ruby | 📅 2026-12-01
 * [SIPVicious OSS](https://github.com/EnableSecurity/sipvicious/) ⭐ 1,116 | 🐛 0 | 🌐 Python | 📅 2026-07-10 - A set of tools to audit SIP based systems
 * [stunner](https://github.com/firefart/stunner) ⭐ 869 | 🐛 4 | 🌐 Go | 📅 2026-11-17 -  a tool to test and exploit STUN, TURN and TURN over TCP servers.
-* [SIPPTS](https://github.com/Pepelux/sippts) ⭐ 580 | 🐛 0 | 🌐 Python | 📅 2026-11-11 - Another set of tools to audit VoIP servers and devices using SIP protocol.
+* [SIPPTS](https://github.com/Pepelux/sippts) ⭐ 581 | 🐛 0 | 🌐 Python | 📅 2026-11-11 - Another set of tools to audit VoIP servers and devices using SIP protocol.
 * [TURNt](https://github.com/praetorian-inc/turnt) ⭐ 444 | 🐛 2 | 🌐 Go | 📅 2026-06-09 - PoC from Praetorian that abuses TURN servers (e.g. Zoom and Teams) to tunnel command-and-control traffic over web-conferencing infrastructure (the "Ghost Calls" technique).
 * [Mr.SIP](https://github.com/meliht/Mr.SIP) ⭐ 439 | 🐛 1 | 🌐 Python | 📅 2026-09-14 - SIP based audit and attack tool.
-* [sipexer](https://github.com/miconda/sipexer) ⭐ 436 | 🐛 0 | 🌐 Go | 📅 2026-11-16 - modern and flexible SIP command line client for testing SIP servers and devices, with custom requests, registration floods, stateful dialogues and lightweight fuzzing.
+* [sipexer](https://github.com/miconda/sipexer) ⭐ 437 | 🐛 0 | 🌐 Go | 📅 2026-11-16 - modern and flexible SIP command line client for testing SIP servers and devices, with custom requests, registration floods, stateful dialogues and lightweight fuzzing.
 * [VIPROY](https://github.com/fozavci/viproy-voipkit) ⭐ 422 | 🐛 19 | 🌐 Ruby | 📅 2022-02-04 - VoIP pentest framework which can be used with the metasploit-framework.
 * [SigPloit](https://github.com/SigPloiter/SigPloit) ⭐ 408 | 🐛 60 | 🌐 Java | 📅 2019-12-17 - Tool which covers all used SS7, GTP (3G), Diameter (4G) or even SIP protocols for IMS and VoLTE infrastructures.
 * [H26Forge](https://github.com/h26forge/h26forge) ⭐ 338 | 🐛 3 | 🌐 Rust | 📅 2026-07-14 - generates and fuzzes syntactically valid but spec-non-compliant H.264 video to find decoder vulnerabilities (relevant to WebRTC video attack surface).
@@ -182,10 +182,10 @@ The following are generic or common vulnerabilities that are related to either s
 
 ## Related lists
 
-* [Awesome Cellular Hacking](https://github.com/W00t3k/Awesome-Cellular-Hacking) ⭐ 4,156 | 🐛 0 | 📅 2026-11-03
-* [Awesome Telco](https://github.com/ravens/awesome-telco) ⭐ 1,043 | 🐛 1 | 🌐 Python | 📅 2026-11-24
+* [Awesome Cellular Hacking](https://github.com/W00t3k/Awesome-Cellular-Hacking) ⭐ 4,159 | 🐛 0 | 📅 2026-11-03
+* [Awesome Telco](https://github.com/ravens/awesome-telco) ⭐ 1,044 | 🐛 1 | 🌐 Python | 📅 2026-11-24
 * [Awesome RTC](https://github.com/rtckit/awesome-rtc/) ⭐ 500 | 🐛 6 | 📅 2026-11-18
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
