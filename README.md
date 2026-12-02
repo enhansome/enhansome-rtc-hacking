@@ -91,7 +91,7 @@ To the extent possible under law, the authors have waived all copyright and rela
 
 ## Open-source tools
 
-* [Metasploit auxiliary modules](https://github.com/rapid7/metasploit-framework/tree/master/modules/auxiliary/voip) ⭐ 39,723 | 🐛 600 | 🌐 Ruby | 📅 2026-12-01
+* [Metasploit auxiliary modules](https://github.com/rapid7/metasploit-framework/tree/master/modules/auxiliary/voip) ⭐ 39,731 | 🐛 591 | 🌐 Ruby | 📅 2026-12-02
 * [SIPVicious OSS](https://github.com/EnableSecurity/sipvicious/) ⭐ 1,116 | 🐛 0 | 🌐 Python | 📅 2026-07-10 - A set of tools to audit SIP based systems
 * [stunner](https://github.com/firefart/stunner) ⭐ 869 | 🐛 4 | 🌐 Go | 📅 2026-11-17 -  a tool to test and exploit STUN, TURN and TURN over TCP servers.
 * [SIPPTS](https://github.com/Pepelux/sippts) ⭐ 581 | 🐛 0 | 🌐 Python | 📅 2026-11-11 - Another set of tools to audit VoIP servers and devices using SIP protocol.
@@ -101,7 +101,7 @@ To the extent possible under law, the authors have waived all copyright and rela
 * [VIPROY](https://github.com/fozavci/viproy-voipkit) ⭐ 422 | 🐛 19 | 🌐 Ruby | 📅 2022-02-04 - VoIP pentest framework which can be used with the metasploit-framework.
 * [SigPloit](https://github.com/SigPloiter/SigPloit) ⭐ 408 | 🐛 60 | 🌐 Java | 📅 2019-12-17 - Tool which covers all used SS7, GTP (3G), Diameter (4G) or even SIP protocols for IMS and VoLTE infrastructures.
 * [H26Forge](https://github.com/h26forge/h26forge) ⭐ 338 | 🐛 3 | 🌐 Rust | 📅 2026-07-14 - generates and fuzzes syntactically valid but spec-non-compliant H.264 video to find decoder vulnerabilities (relevant to WebRTC video attack surface).
-* [bluebox-ng](https://github.com/jesusprubio/bluebox-ng) ⭐ 265 | 🐛 0 | 🌐 Go | 📅 2026-11-24 - Pentesting framework using Node.js powers, focused in VoIP. (public archive)
+* [bluebox-ng](https://github.com/jesusprubio/bluebox-ng) ⭐ 265 | 🐛 1 | 🌐 Go | 📅 2026-12-02 - Pentesting framework using Node.js powers, focused in VoIP. (public archive)
 * [SeeYouCM Thief](https://github.com/trustedsec/SeeYouCM-Thief) ⭐ 207 | 🐛 0 | 🌐 Python | 📅 2026-11-01 - download and parse configuration files from Cisco phone systems searching for SSH credentials
 * [Turner](https://github.com/staaldraad/turner) ⭐ 199 | 🐛 1 | 🌐 Go | 📅 2023-12-30 - PoC for tunnelling HTTP over a permissive/open TURN server.
 * [sipsak](https://github.com/nils-ohlmeier/sipsak) ⭐ 177 | 🐛 25 | 🌐 C | 📅 2025-05-26 - SIP swiss army knife, has some features that can be used for security testing (e.g. flood more or random mode)
@@ -182,10 +182,10 @@ The following are generic or common vulnerabilities that are related to either s
 
 ## Related lists
 
-* [Awesome Cellular Hacking](https://github.com/W00t3k/Awesome-Cellular-Hacking) ⭐ 4,159 | 🐛 0 | 📅 2026-11-03
-* [Awesome Telco](https://github.com/ravens/awesome-telco) ⭐ 1,044 | 🐛 1 | 🌐 Python | 📅 2026-11-24
+* [Awesome Cellular Hacking](https://github.com/W00t3k/Awesome-Cellular-Hacking) ⭐ 4,163 | 🐛 0 | 📅 2026-11-03
+* [Awesome Telco](https://github.com/ravens/awesome-telco) ⭐ 1,044 | 🐛 0 | 🌐 Python | 📅 2026-12-01
 * [Awesome RTC](https://github.com/rtckit/awesome-rtc/) ⭐ 500 | 🐛 6 | 📅 2026-11-18
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
